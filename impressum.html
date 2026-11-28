@@ -1,0 +1,217 @@
+  <!DOCTYPE html>
+<html lang="de" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hallo Mehrweg</title>
+  <link href="css/custom.css" rel="stylesheet">
+</head>
+
+<body>
+  <header class="container my-4 fw-semibold">
+    <nav class="d-flex flex-wrap align-items-center gap-3" aria-label="Hauptnavigation">
+
+      <!-- left column: logo on mobile, empty spacer on desktop (keeps the list centered) -->
+      <div class="col">
+        <a class="lg:d-none" href="index.html">
+          <img src="img/logo.svg" alt="Hallo Mehrweg" height="40">
+        </a>
+      </div>
+
+      <ul class="nav theme-primary col-12 lg:col-auto justify-content-center align-items-center order-last lg:order-0">
+        <li class="nav-item">
+          <a class="nav-link" href="ergebnisse.html">PRODUKTE</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="anbieter.html">ANBIETER</a>
+        </li>
+        <li class="nav-item d-none lg:d-flex mx-6">
+          <a href="index.html">
+            <img src="img/logo.svg" alt="Hallo Mehrweg" height="40">
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="ueber-uns.html">ÜBER UNS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="impressum.html">KONTAKT</a>
+        </li>
+      </ul>
+
+      <!-- right column: icons + search -->
+      <div class="col d-flex flex-column align-items-end gap-1">
+        <div class="d-flex gap-2 pe-2">
+          <a href="ergebnisse.html"><img src="img/icon-heart.svg" alt="Merkliste" width="16" height="16"></a>
+          <a href="konto.html"><img src="img/icon-cart.svg" alt="Warenkorb" width="16" height="16"></a>
+          <a href="konto.html"><img src="img/icon-user.svg" alt="Konto" width="16" height="16"></a>
+        </div>
+
+        <search>
+          <label class="form-control form-adorn form-adorn-end border-0 py-0 min-h-0 bg-1 w-10 pe-2">
+            <div class="form-adorn-icon" aria-hidden="true">
+              <img src="img/icon-search.svg" alt="" width="16" height="16">
+            </div>
+            <input type="search" id="search" class="form-ghost" aria-label="Suchen">
+          </label>
+        </search>
+      </div>
+
+    </nav>
+  </header>
+  
+<main>
+  <div class="container py-8 lg:px-12">
+    <h1 class="fg-primary text-lg fw-semibold mb-4">Impressum</h1>
+
+    <p class="text-sm"><em>Hinweis: „Hallo Mehrweg“ ist ein fiktives Projekt im Rahmen der Lehrveranstaltung
+      Webbasierte Programmierung 1. Alle Angaben sind Beispieldaten.</em></p>
+
+    <section class="mb-4" aria-labelledby="imp-anbieter">
+      <h2 id="imp-anbieter" class="fg-primary text-base fw-semibold">Angaben gemäß § 5 DDG</h2>
+      <p>
+        Hallo Mehrweg GmbH<br>
+        Musterstraße 1<br>
+        80999 München
+      </p>
+      <p>
+        Vertreten durch:<br>
+        Max Mustermann (Geschäftsführer)
+      </p>
+    </section>
+
+    <section class="mb-4" aria-labelledby="imp-kontakt">
+      <h2 id="imp-kontakt" class="fg-primary text-base fw-semibold">Kontakt</h2>
+      <p>
+        Telefon: <a href="tel:+498912345678">089/1234567-8</a><br>
+        Telefax: 089/1234567-9<br>
+        E-Mail: <a href="mailto:mail@mustermann.de">mail@mustermann.de</a><br>
+        Website: <a href="https://www.mustermann.de" rel="noopener">www.mustermann.de</a>
+      </p>
+    </section>
+
+    <section class="mb-4" aria-labelledby="imp-register">
+      <h2 id="imp-register" class="fg-primary text-base fw-semibold">Registereintrag und Steuer</h2>
+      <p>
+        Registergericht: Amtsgericht München<br>
+        Registernummer: HRB 123456<br>
+        Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE123456789
+      </p>
+    </section>
+
+    <section class="mb-4" aria-labelledby="imp-redaktion">
+      <h2 id="imp-redaktion" class="fg-primary text-base fw-semibold">Verantwortlich für redaktionelle Inhalte</h2>
+      <p>
+        Verantwortlich im Sinne des § 18 Abs. 2 MStV:<br>
+        Moritz Schreiberling<br>
+        Musterstraße 2<br>
+        80999 München
+      </p>
+    </section>
+
+    <section class="mb-4" aria-labelledby="imp-streit">
+      <h2 id="imp-streit" class="fg-primary text-base fw-semibold">Verbraucherstreitbeilegung</h2>
+      <p>
+        Wir sind weder bereit noch verpflichtet, an Streitbeilegungsverfahren vor einer
+        Verbraucherschlichtungsstelle teilzunehmen.
+      </p>
+    </section>
+
+    <section class="mb-4" aria-labelledby="imp-bilder">
+      <h2 id="imp-bilder" class="fg-primary text-base fw-semibold">Bildnachweise</h2>
+
+      <h3 class="text-sm fw-semibold">Fotos</h3>
+      <ul class="text-sm">
+        <li>Foto von <a href="https://unsplash.com/de/@nauvalhil?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Nauval Hilmi</a> auf <a href="https://unsplash.com/de/fotos/eine-gruppe-von-holzernen-schalen-und-tellern-auf-einem-tisch-C5eZRf7TkQA?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Unsplash</a></li>
+        <li>Foto von <a href="https://unsplash.com/de/@charlesdeluvio?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">charlesdeluvio</a> auf <a href="https://unsplash.com/de/fotos/blauer-deckel-durchsichtige-plastikflasche-Z2NCX2qIIjg?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Unsplash</a></li>
+        <li>Foto von <a href="https://unsplash.com/de/@ericatan5566?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">TAN Erica</a> auf <a href="https://unsplash.com/de/fotos/runde-weisse-keramikschale-zCYO9HxEAjI?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Unsplash</a></li>
+        <li>Foto von <a href="https://unsplash.com/de/@justalifein?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Ruben Mavarez</a> auf <a href="https://unsplash.com/de/fotos/mikrowellenofen-auf-einer-waschmaschine-gestapelt-p9RU1DWwasQ?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Unsplash</a></li>
+        <li>Foto von <a href="https://unsplash.com/de/@lmtrochezz?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Lina Trochez</a> auf <a href="https://unsplash.com/de/fotos/selektive-fokusfotografie-einer-frau-die-gelbe-blutenblatter-halt-ktPKyUs3Qjs?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Unsplash</a></li>
+        <li>Foto von <a href="https://unsplash.com/de/@priscilladupreez?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Priscilla Du Preez</a> auf <a href="https://unsplash.com/de/fotos/personen-hand-mit-weissem-schnee-KNf9AeHpI9o?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText" rel="noopener">Unsplash</a></li>
+        <!-- TODO: add the real profile + photo links for the next three entries (href is empty in your version) -->
+        <li>Foto von <a href="#">Hamond Duvas</a> auf <a href="#">Unsplash</a></li>
+        <li>Foto von <a href="#">Sebastian Tütz</a> auf <a href="#">Unsplash</a></li>
+        <li>Foto von <a href="#">Sergei De Vie</a> auf <a href="#">Unsplash</a></li>
+        <!-- TODO: one <li> for EVERY remaining photo (hero, Ergebnisse, Produktseite, Über uns, ...) -->
+      </ul>
+
+      <h3 class="text-sm fw-semibold">Logos, Icons und Grafiken</h3>
+      <ul class="text-sm">
+        <li>Logo „Hallo Mehrweg“, Icons und Social-Media-Symbole: Eigene Erstellung / [Quelle und Lizenz eintragen, z. B. Bootstrap Icons, MIT-Lizenz]</li>
+        <li>Anbieter-Logos (greenbox, to-go Verpackungen, Ornamin, Rebowl, packoa, bioodi): [Quelle / Nutzungsgrundlage eintragen]</li>
+      </ul>
+
+      <h3 class="text-sm fw-semibold">Schriftarten</h3>
+      <ul class="text-sm">
+        <li>[Schriftart eintragen, z. B. Jost] – Lizenz: [z. B. SIL Open Font License 1.1], Quelle: [URL]</li>
+      </ul>
+    </section>
+  </div>
+</main>
+  
+  
+  
+  <footer class="bg-1 border-top border-3 border-primary py-8">
+    <div class="container">
+      <div class="row">
+
+        <div class="col">
+          <h2 class="fg-primary fw-semibold fs-lg">SHOP</h2>
+          <ul class="list-unstyled">
+            <li><a href="ergebnisse.html">Flaschen</a></li>
+            <li><a href="ergebnisse.html">Schüsseln</a></li>
+            <li><a href="ergebnisse.html">Mikrowellen-Produkte</a></li>
+            <li><a href="ergebnisse.html">Frischhalten</a></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <h2 class="fg-primary fw-semibold fs-lg">UNSER</h2>
+          <ul class="list-unstyled">
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="ueber-uns.html">Nachhaltigkeit</a></li>
+            <li><a href="ueber-uns.html">Unternehmensführung</a></li>
+            <li><a href="anbieter.html">Partnerschaften</a></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <h2 class="fg-primary fw-semibold fs-lg">HILFE</h2>
+          <ul class="list-unstyled">
+            <li><a href="impressum.html">Kontakt</a></li>
+            <li><a href="ueber-uns.html#faq">Q&amp;A</a></li>
+            <li><a href="konto.html">Mein Konto</a></li>
+            <li><a href="konto.html">Bonuspunkte</a></li>
+            <li><a href="datenschutz.html">Datenschutz</a></li>
+            <li><a href="impressum.html">Impressum</a></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <h2 class="fg-primary fw-semibold fs-lg">ANMELDEN</h2>
+          <p>Werde Mitglied und sammle Bonuspunkte für deinen nächsten Einkauf!</p>
+          <a href="konto.html" class="btn-solid theme-primary">Jetzt anmelden!</a>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-center gap-2 my-3">
+        <a href="#" aria-label="Facebook"><img src="img/social-facebook.svg" alt="" width="18" height="18"></a>
+        <a href="#" aria-label="Pinterest"><img src="img/social-pinterest.svg" alt="" width="18" height="18"></a>
+        <a href="#" aria-label="Twitter"><img src="img/social-twitter.svg" alt="" width="18" height="18"></a>
+        <a href="#" aria-label="YouTube"><img src="img/social-youtube.svg" alt="" width="18" height="18"></a>
+      </div>
+
+      <p class="text-center small mx-auto w-50 fg-3">
+        Der Inhalt dieser Website ist urheberrechtlich geschützt und das Eigentum der MARKE.
+        Das Geschäftskonzept von MARKE lautet: Gestalte deine Zukunft GRÜN
+      </p>
+
+      <div class="text-center">
+        <img src="img/logo.svg" alt="Hallo Mehrweg" height="36">
+      </div>
+
+    </div>
+  </footer>
+</body>
+
+</html>
